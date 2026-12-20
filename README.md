@@ -4,7 +4,7 @@
 
 > هاي نسخة عرض **ببيانات وهمية بالكامل**: الشركة والمندوبين والأرقام كلها مولّدة. النسخة الأصلية شغالة عند شركة حقيقية ومربوطة بنظامها.
 
-**🔗 الديمو المباشر:** `https://lythalshryf396-prog.github.io/Company-Financial-Dashboard/#home`
+**🔗 الديمو المباشر:** `https://laithalsharif.github.io/Company-Financial-Dashboard/#home`
 
 ![شاشة العرض](screenshots/tv-1.png)
 
